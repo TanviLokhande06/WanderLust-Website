@@ -1,0 +1,307 @@
+body {
+    font-family: "Plus Jakarta Sans", sans-serif !important;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    flex: 1;
+}
+
+/* Navbar */
+.navbar {
+    height: 5rem;
+    background-color: white;
+}
+
+.fa-compass {
+    color: #fe424d;
+    font-size: 2rem;
+    margin-left: 2rem;
+}
+
+.nav-link {
+    color: #222222 !important;
+}
+
+/* Footer */
+.f-info-links a {
+    text-decoration: none;
+    color: #222222;
+}
+
+.f-info-links a:hover {
+    text-decoration: underline;
+}
+
+.f-info-links,
+.f-info-socials,
+.f-info-brand {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.f-info-socials i {
+    font-size: 1.2rem;
+    margin-right: 1rem;
+}
+
+.f-info {
+    text-align: center;
+    height: 8rem;
+    background-color: #ebebeb;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+}
+
+/* Cards */
+.listing-card {
+    border: none !important;
+    margin-bottom: 2rem;
+}
+
+.card-img-top {
+    border-radius: 1rem !important;
+    width: 100% !important;
+    object-fit: cover !important;
+}
+
+.card-body {
+    padding: 0 !important;
+}
+
+.card-text p {
+    font-weight: 400;
+}
+
+.listing-link {
+    text-decoration: none;
+}
+
+/* Card Effect */
+.card-img-overlay {
+    opacity: 0;
+}
+
+.card-img-overlay:hover {
+    opacity: 0.2;
+    background-color: white;
+}
+
+/* New Page */
+.add-btn {
+    border: none !important;
+    background-color: #fe424d !important;
+}
+
+/* Edit Page */
+.edit-btn {
+    border: none !important;
+    background-color: #fe424d !important;
+}
+
+/* Show Page */
+.show-img {
+    height: 30vh;
+}
+
+.btns {
+    display: flex;
+}
+
+.show-card {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+/* map */
+#map {
+    height: 300px;
+    width: 90vh;
+}
+
+/* Index Page */
+#filters {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 0;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+}
+
+#filters::-webkit-scrollbar {
+    display: none;
+}
+
+.filter {
+    text-align: center;
+    opacity: 0.7;
+    text-decoration: none;
+    color: black;
+    min-width: 70px;
+    flex-shrink: 0;
+    font-size: 0.8rem;
+}
+
+.filter:hover {
+    opacity: 1;
+    cursor: pointer;
+}
+
+.filter p {
+    font-size: 0.8rem;
+    margin: 0.25rem 0 0;
+}
+
+.filter i {
+    font-size: 1.2rem;
+}
+
+.tax-toggle {
+    border: 1px solid black;
+    border-radius: 1rem;
+    height: 3rem;
+    padding: 0 0.8rem;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+/* Media Queries */
+/* Show Page */
+@media (max-width: 767px) {
+
+    .offset-3,
+    .offset-4 {
+        margin-left: 0 !important;
+    }
+
+    .col-6,
+    .col-8,
+    .col-5,
+    .col-1 {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+    }
+
+    .listing-card {
+        margin: 0 1rem;
+    }
+
+    h3 {
+        padding: 0 1rem;
+        text-align: left;
+    }
+
+    .btns {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+        margin: 1rem;
+    }
+
+    .btns .btn {
+        width: 100%;
+    }
+
+    .card.col-5 {
+        margin-left: 0 !important;
+    }
+
+    .col-8.offset-3.mb-3 {
+        padding: 0 1rem;
+    }
+
+    #map {
+        width: 100%;
+        height: 260px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+    .offset-3 {
+        margin-left: 12.5% !important;
+    }
+
+    .offset-4 {
+        margin-left: 16.666% !important;
+    }
+
+    .col-6,
+    .col-8 {
+        width: 75% !important;
+        max-width: 75% !important;
+        flex: 0 0 75% !important;
+    }
+
+    .card.col-5 {
+        width: 48% !important;
+        margin-left: 1% !important;
+    }
+
+    .btns {
+        margin-left: 12.5%;
+    }
+
+    #map {
+        height: 320px;
+    }
+}
+
+@media (min-width: 992px) {
+
+    .col-8.offset-3.mb-3 {
+        width: 50% !important;
+        margin-left: 25% !important;
+        max-width: 50% !important;
+        padding: 0;
+    }
+
+    .card.col-5 {
+        width: 45.666666% !important;
+        margin-left: 1rem;
+    }
+}
+
+/* New Page */
+@media (max-width: 767px) {
+
+    .col-8.offset-2 {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin-left: 0 !important;
+        padding: 0 1rem;
+    }
+
+    .form-control,
+    .form-select {
+        font-size: 0.95rem;
+    }
+
+    .add-btn {
+        width: 100%;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+    .col-8.offset-2 {
+        width: 83.333% !important;
+        margin-left: 8.333% !important;
+    }
+
+    .add-btn {
+        width: auto;
+    }
+}
